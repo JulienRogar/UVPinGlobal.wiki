@@ -14,7 +14,3 @@ The tool is split into two parts, [Create](https://github.com/JulienRogar/UVPinG
 ### Mirror
 
 ## Display
-### Data
-
-***
-### Manage
