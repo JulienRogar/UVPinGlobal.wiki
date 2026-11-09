@@ -53,7 +53,7 @@ The offset can be applied on **a new parent**, on **the object itself** or on **
 ● <u>**Match:**</u>\
 Method to determine the UV position on geometry.
 
-<img width="1180" height="44" alt="Create Match UIs" src="https://github.com/user-attachments/assets/d076302d-40fc-4b9e-b210-07fed219d587" />
+<img width="823" height="30" alt="Create Match UIs" src="https://github.com/user-attachments/assets/d076302d-40fc-4b9e-b210-07fed219d587" />
 
 -Coordinate: Custom U V values\
 -Closest to other: Closest on geometry's mesh/surface to object's world position\
