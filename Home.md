@@ -131,6 +131,67 @@ Extra options on right-click menus:
 -Empty coordinate index (as default Maya delete coordinate button)\
 -Shift next indexes to not leave an empty index
 
+## Public commands
+Python commands usable with UVPin_Global module.
+\
+\
+**Load()**\
+Load/Create UVPin_Global instance.\
+`Load( multi_windows=True, keep_win_pref=False, tab=1 )`
+
+**<u>Parameters:</u>**\
+**'multi_windows' (bool):** Create a new window instance of the tool.
+
+**'keep_win_pref' (bool):** Keep window preferences as position or size.\
+_→ Note: If multiple windows, each one will have it's own window preferences saved following their incremented name._
+
+**'tab' (int):** Define which tab to show after creating the window ( 1:Create UVPin, 2:Display UVPin ).
+
+___
+
+**Build_Window()**\
+Build instance window.\
+`Build_Window( self, self_idx:int, tab:int, partial_empty=None )`
+
+**<u>Parameters:</u>**\
+**'self' (None/UVPin_Global):** class object. If None, autofilled with the help of 'self_idx'.
+
+**'self_idx' (int):** class object index in global_win_instances.
+
+**'tab' (int):** Define which tab to show after creating the window ( 1:Create UVPin, 2:Display UVPin ).
+
+**'partial_empty' (bool):** Extra 'False' argument from partial() when function call includes argument(s).
+
+___
+
+**Close()**\
+Close a specific instance and it's window.\
+`Close( self_idx:int )`
+
+**<u>Parameters:</u>**\
+**'self_idx' (int):** class object index in global_win_instances.
+
+___
+
+**Close_All()**\
+Close all instances and their window.\
+`Close_All()`
+
+___
+
+**Print_Global()**\
+Print global window instances.\
+`Print_Global()`
+
+___
+
+**Print_Data()**\
+Print data from each global window instances.\
+`Print_Data( self_idx=None )`
+
+**<u>Parameters:</u>**\
+**'self_idx' (None/int):** If None, print for every instances else the instance at called index.
+
 ___
 
 Thank you for reading the wiki, feedback and issue report are greatly welcomed. Hopefully this tool can be useful to you
