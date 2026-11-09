@@ -158,7 +158,7 @@ Build instance window.\
 `Build_Window( self, self_idx:int, tab:int, partial_empty=None )`
 
 **<u>Parameters:</u>**\
-**'self' (None/UVPin_Global):** class object. If None, autofilled with the help of 'self_idx'.
+**'self' (None/UVPin_Global_Window):** class object. If None, autofilled with the help of 'self_idx'.
 
 **'self_idx' (int):** class object index in global_win_instances.
 
