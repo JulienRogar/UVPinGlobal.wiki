@@ -102,6 +102,8 @@ Behavior to expect from mirrored object.
 ● <u>**Create object:**</u>\
 Create uvPin node if doesn't exist yet and Object(s) or just coordinate(s).
 
+_
+
 ## Display
 <img width="411" height="373" alt="Default Display UI" src="https://github.com/user-attachments/assets/8fd53301-29f7-4ea6-a210-b772cbd794b8" />\
 _Default interface_
@@ -130,6 +132,8 @@ Extra options on right-click menus:
 ● <u>**Delete coordinate options:**</u>\
 -Empty coordinate index (as default Maya delete coordinate button)\
 -Shift next indexes to not leave an empty index
+
+_
 
 ## Public commands
 Python commands usable with UVPin_Global module.
