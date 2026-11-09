@@ -164,7 +164,7 @@ Build instance window.\
 
 **'tab' (int):** Define which tab to show after creating the window ( 1:Create UVPin, 2:Display UVPin ).
 
-**'partial_empty' (bool):** Extra 'False' argument from partial() when function call includes argument(s).
+**'partial_empty' (bool):** _(To ignore) Extra 'False' argument from partial() when function call includes argument(s)._
 
 ___
 
